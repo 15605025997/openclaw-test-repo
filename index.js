@@ -1,1 +1,1 @@
-console.log('Hello, OpenClaw!');
+console.log('Hello, OpenClaw! Fixed bug.');
